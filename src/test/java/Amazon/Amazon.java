@@ -16,9 +16,12 @@ public class Amazon {
       Thread.sleep(3000);
       
     driver.findElement(By.id("twotabsearchtextbox")).sendKeys("i phone 15 pro phone");
+    driver.findElement(By.id("nav-search-submit-button")).click();
+    driver.findElement(By.id("a-autoid-1-announce")).click();
+    driver.findElement(By.id("nav-cart-count-container")).click();
+    driver.findElement(By.name("proceedToRetailCheckout")).click();
     
-    
-      
+          
       
      
 }

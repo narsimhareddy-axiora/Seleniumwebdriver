@@ -42,7 +42,7 @@ public class saucedemo {
    
    
          driver.findElement(By.id("finish")).click();
-     driver.quit();
+     driver.quit(); 
 	}
 
 }
